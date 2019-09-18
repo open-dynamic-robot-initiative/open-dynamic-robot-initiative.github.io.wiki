@@ -1,1 +1,1 @@
-* [[Open-Dynamic-Robot-Initiative-Documentation]]
+* [Open-Dynamic-Robot-Initiative-Documentation]
