@@ -1,2 +1,2 @@
-* [Home]
-  * [MasterBoard]
+* [Home](https://github.com/open-dynamic-robot-initiative/open-dynamic-robot-initiative.github.io/wiki)
+  * [MasterBoard](https://github.com/open-dynamic-robot-initiative/open-dynamic-robot-initiative.github.io/wiki/MasterBoard)
