@@ -3,7 +3,7 @@
 ## I/ Installation procedure
 
 For now these instruction contain some private repository installation.
-Please ask mnaveau@tue.mpg.de or vberenz@tue.mpg.de in roder to get access.
+Please ask mnaveau@tue.mpg.de or vberenz@tue.mpg.de in order to get access.
 
 The first step is to create some development folder:
 
